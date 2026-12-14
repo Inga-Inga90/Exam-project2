@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front-End კურსი - სტუდენტები და რეგისტრაცია</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+        <div class="container">
+        <h1 style="text-align: center; margin-bottom: 25px; color: #2c3e50;">Front-End კურსის პორტალი</h1>
+        
+        <!-- 1. ცხრილის სექცია -->
+        <section class="section-box">
+            <h2>სტუდენტების შეფასებები</h2>
+            <table>
+                <caption>Front-End კურსის სტუდენტები</caption>
+
+                <thead>
+                    <tr>
+                        <th rowspan="2">#</th>
+                        <th rowspan="2">სახელი</th>
+                        <th colspan="3">შეფასება</th>
+                        <th rowspan="2">საშუალო ქულა</th>
+                    </tr>
+                    <tr>
+                        <th>HTML</th>
+                        <th>CSS</th>
+                        <th>JS</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>ინგა შავაძე</td>
+                        <td>95</td>
+                        <td>90</td>
+                        <td>88</td>
+                        <td><strong>96.9 😊 </strong></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>ანა </td>
+                        <td>100</td>
+                        <td>98</td>
+                        <td>92</td>
+                        <td><strong>96.7</strong></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>ნიკა </td>
+                        <td>85</td>
+                        <td>80</td>
+                        <td>84</td>
+                        <td><strong>83.0</strong></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>მარიამ </td>
+                        <td>92</td>
+                        <td>95</td>
+                        <td>90</td>
+                        <td><strong>92.3</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- 2. ვიდეოს და YouTube ლინკის სექცია -->
+        <section class="section-box video-section">
+            <h2>პროგრამირების შესავალი (ვიდეო გაკვეთილი HTML)</h2>
+            <div class="video-wrapper">
+                <video controls>
+                    <source src="video/HTMLin5minutes.mp4" type="video/mp4">
+                    თქვენს ბრაუზერს არ აქვს ვიდეოს მხარდაჭერა.
+                </video>
+            </div>
+
+            <!-- YouTube ლინკის ბლოკი (ზუსტად ვიდეოს ქვეშ) -->
+            <div class="youtube-link-box">
+                <p>გსურს მეტი გაკვეთილის ნახვა პროგრამირებაზე?</p>
+                <a href="https://www.youtube.com/results?search_query=HTml" target="_blank" rel="noopener noreferrer" class="yt-btn">
+                    ▶ გადადი YouTube-ზე
+                </a>
+            </div>
+        </section>
+
+        <!-- 3. აუდიო სექცია -->
+<section class="section-box audio-section">
+    <h2>აუდიო გაკვეთილი / პოდკასტი</h2>
+    <div class="audio-wrapper" style="text-align: center; margin-top: 15px;">
+        <audio controls style="width: 100%; max-width: 500px;">
+            <source src="audio/HTMLin5minutes.mp3" type="audio/mpeg">
+            თქვენს ბრაუზერს არ აქვს აუდიო ფლეიერის მხარდაჭერა.
+        </audio>
+    </div>
+</section>
+
+
+        <!-- 4. რეგისტრაციის ფორმის სექცია -->
+        <section class="section-box">
+            <h2>რეგისტრაციის ფორმა</h2>
+            <form action="#" method="POST">
+                
+                <!-- პირადი ინფორმაცია -->
+                <fieldset>
+                    <legend>პირადი ინფორმაცია</legend>
+                    
+                    <div class="form-row">
+                        <label for="fullname">სახელი:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="შეიყვანეთ სახელი და გვარი" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">ელ-ფოსტა:</label>
+                        <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="password">პაროლი:</label>
+                        <input type="password" id="password" name="password" placeholder="შეიყვანეთ პაროლი" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="age">ასაკი:</label>
+                        <input type="number" id="age" name="age" min="10" max="100" placeholder="მაგ: 20">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="dob">დაბადების თარიღი:</label>
+                        <input type="date" id="dob" name="dob">
+                    </div>
+
+                    <div class="form-row">
+                        <label>სქესი:</label>
+                        <div class="inline-group">
+                            <label><input type="radio" name="gender" value="male"> მამაკაცი</label>
+                            <label><input type="radio" name="gender" value="female"> ქალი</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- დამატებითი ინფორმაცია -->
+                <fieldset>
+                    <legend>დამატებითი ინფორმაცია</legend>
+
+                    <div class="form-row">
+                        <label>ინტერესი:</label>
+                        <div class="inline-group">
+                            <label><input type="checkbox" name="interest" value="html"> HTML</label>
+                            <label><input type="checkbox" name="interest" value="css"> CSS</label>
+                            <label><input type="checkbox" name="interest" value="js"> JavaScript</label>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="course">აირჩიე კურსი:</label>
+                        <select id="course" name="course">
+                            <option value="" disabled selected>-- აირჩიეთ სასურველი კურსი --</option>
+                            <option value="frontend">Front-End Development (HTML, CSS, JS)</option>
+                            <option value="react">React JS</option>
+                            <option value="uiux">UI/UX დიზაინი (Figma)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row align-top">
+                        <label for="message">შეტყობინება:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="დაწერეთ დამატებითი კომენტარი..."></textarea>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="submit-btn">რეგისტრაცია</button>
+            </form>
+        </section>
+
+    </div>
+
+</body>
+</html>
